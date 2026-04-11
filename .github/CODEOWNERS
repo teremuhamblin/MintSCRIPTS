@@ -1,0 +1,29 @@
+👤 CODEOWNERS — MintSCRIPTS
+Définition des responsables du code et des zones du projet.
+
+Le mainteneur principal du projet
+* @teremuhamblin 
+
+Scripts principaux
+scripts/mint22-system-security-optimize.sh @teremuhamblin 
+scripts/mint22-desktop-media-custom.sh @Teremu
+scripts/banner.sh @Teremu
+
+Modules
+modules/* @teremuhamblin 
+
+Documentation
+README.md @teremuhamblin 
+.github/CHANGELOG.md @teremuhamblin 
+.github/SECURITY.md @teremuhamblin 
+.github/CONTRIBUTING.md @teremuhamblin 
+.github/ROADMAP.md @teremuhamblin 
+
+Configurations
+config/* @teremuhamblin 
+
+Logs (non versionnés mais structure suivie)
+logs/ @teremuhamblin 
+`
+
+---

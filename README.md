@@ -16,8 +16,7 @@
 ![Bash](https://img.shields.io/badge/Bash-5%2B-87CF3E?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Security](https://img.shields.io/badge/S%C3%A9curit%C3%A9-Hardened-critical?style=for-the-badge&logo=letsencrypt&logoColor=white)
 
-![License](https://img.shields.io/github/license/teremuhamblin/MintSCRIPTS?style=flat-square&color=blue)
-![Stars](https://img.shields.io/github/stars/teremuhamblin/MintSCRIPTS?style=flat-square&color=yellow)
+![Stars](https://img.shields.io/github/stars/teremuhamblin/MintSCRIPTS?style=flat-square&color=lightgreen)
 ![Last commit](https://img.shields.io/github/last-commit/teremuhamblin/MintSCRIPTS?style=flat-square&color=success)
 ![Issues](https://img.shields.io/github/issues/teremuhamblin/MintSCRIPTS?style=flat-square&color=orange)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)

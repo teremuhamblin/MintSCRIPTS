@@ -8,9 +8,12 @@
 
 <br>
 
+---
+
 ![Linux Mint](https://img.shields.io/badge/Linux%20Mint-22%20Cinnamon-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Base-Ubuntu%2024.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-5%2B-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+![Bash](https://img.shields.io/badge/Bash-5%2B-87CF3E?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Security](https://img.shields.io/badge/S%C3%A9curit%C3%A9-Hardened-critical?style=for-the-badge&logo=letsencrypt&logoColor=white)
 
 ![License](https://img.shields.io/github/license/teremuhamblin/MintSCRIPTS?style=flat-square&color=blue)
@@ -20,6 +23,8 @@
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)
 ![X11](https://img.shields.io/badge/X11-%E2%9C%94-informational?style=flat-square)
 ![Wayland](https://img.shields.io/badge/Wayland-%E2%9C%94-informational?style=flat-square)
+
+---
 
 [🛰️ Présentation](#️-présentation) •
 [📦 Contenu](#-contenu-du-projet) •
